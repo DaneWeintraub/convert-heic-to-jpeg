@@ -1,0 +1,21 @@
+HEIC to JPEG uses the following third-party software. Their respective
+licenses apply. See the licenses folder for notices and license texts.
+
+Python 3.11 - https://www.python.org/downloads/source/
+Pillow 13.0.0 - https://github.com/python-pillow/Pillow/tree/13.0.0
+pi-heif 1.4.0 - https://pypi.org/project/pi-heif/1.4.0/
+libheif 1.23.0 - https://github.com/strukturag/libheif/tree/v1.23.0
+libde265 1.1.1 - https://github.com/strukturag/libde265/tree/v1.1.1
+Qt 6.12.1 - https://download.qt.io/archive/qt/6.12/6.12.1/submodules/
+PySide6 Essentials and Shiboken 6.12.1 - https://code.qt.io/cgit/pyside/pyside-setup.git/?h=v6.12.1
+PyInstaller - https://github.com/pyinstaller/pyinstaller
+Inno Setup - https://jrsoftware.org/isinfo.php
+
+The libheif and libde265 versions above are reported by the bundled
+decoder. The wheel's upstream license notice lists older source links.
+
+Qt, PySide6, Shiboken and the HEIF decoder use their LGPLv3 options.
+LGPLv3 and GPLv3 texts are included. The application's Python source
+and requirements are in source. The shared libraries under _internal
+can be replaced with compatible modified builds. No restriction is
+imposed on reverse engineering for debugging library modifications.
